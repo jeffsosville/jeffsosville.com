@@ -6,12 +6,9 @@
   --link: #0000ee;
   --visited: #551a8b;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Courier New", monospace;
+  color-scheme: light;
   --book: "Literata", Georgia, "Times New Roman", serif;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --bg: #111111; --fg: #dddddd; --dim: #888888; --link: #8ab4f8; --visited: #c58af9; color-scheme: dark; }
-}
-:root[data-theme="dark"] { --bg: #111111; --fg: #dddddd; --dim: #888888; --link: #8ab4f8; --visited: #c58af9; color-scheme: dark; }
 
 body {
   background: var(--bg);
