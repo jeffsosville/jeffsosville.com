@@ -1,0 +1,43 @@
+/* One plain column of monospace text. Novel chapters use Literata. */
+:root {
+  --bg: #ffffff;
+  --fg: #111111;
+  --dim: #666666;
+  --link: #0000ee;
+  --visited: #551a8b;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Courier New", monospace;
+  --book: "Literata", Georgia, "Times New Roman", serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #111111; --fg: #dddddd; --dim: #888888; --link: #8ab4f8; --visited: #c58af9; color-scheme: dark; }
+}
+:root[data-theme="dark"] { --bg: #111111; --fg: #dddddd; --dim: #888888; --link: #8ab4f8; --visited: #c58af9; color-scheme: dark; }
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--mono);
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 40px 16px 80px;
+}
+main { max-width: 66ch; }
+h1, h2 { font-size: inherit; font-weight: bold; margin: 0; }
+h2 { margin-top: 2.4em; }
+p, ul { margin: 1em 0 0; }
+ul { padding-left: 2ch; list-style: "- "; }
+a { color: var(--link); }
+a:visited { color: var(--visited); }
+a:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.dim { color: var(--dim); }
+.novel { font-family: var(--book); font-size: 18px; line-height: 1.65; }
+hr { border: 0; border-top: 1px dashed var(--dim); margin: 2.4em 0 0; }
+
+/* chapter pages */
+.chapter { max-width: 34em; font-family: var(--book); font-size: 19px; line-height: 1.7; }
+.chapter h1 { font-family: var(--book); font-size: 28px; font-weight: 700; margin-top: 1.6em; line-height: 1.25; }
+.chapter p { margin: 0; text-indent: 1.5em; }
+.chapter h1 + p, .chapter .break + p { text-indent: 0; }
+.chapter .break { text-align: center; margin: 1.2em 0; text-indent: 0; }
+.nav { font-family: var(--mono); font-size: 15px; }
